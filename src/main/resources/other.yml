@@ -1,0 +1,22 @@
+
+foo:
+  str: 'bar'
+  int: 114
+  double: 5.14
+  percent: '60%'
+  boolean: no
+  list:
+    - 'foo'
+    - 'bar'
+    - 'example'
+  section:
+    group1: 50.0
+    group2: 100.0
+
+  section-list:
+    - type: foo
+      value: 1
+    - type: bar
+      value: 2
+    - type: example
+      value: 3
